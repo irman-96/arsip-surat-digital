@@ -1,0 +1,7 @@
+{
+  "name": "Arsip Surat Digital",
+  "description": "A web application for managing government office documents using Google Sheets as a backend, with AI-powered document scanning features.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
